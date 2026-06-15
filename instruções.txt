@@ -1,0 +1,1 @@
+Criar , com os arquivos de exemplo, um arquivo único php com todas as operações do CRUD  em formato de funções. 

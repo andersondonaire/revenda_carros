@@ -1,0 +1,64 @@
+$configuracoesPDO = [
+
+    /*
+    // Exibe erros do banco como exceções (recomendado)
+    PDO::ATTR_ERRMODE
+
+    Configuração nativa:
+    PDO::ERRMODE_SILENT
+
+    Opções:
+    PDO::ERRMODE_SILENT     -> Não exibe erros (padrão)
+    PDO::ERRMODE_WARNING    -> Exibe warnings
+    PDO::ERRMODE_EXCEPTION  -> Lança exceções (recomendado)
+    */
+    PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
+
+
+    /*
+    // Retorna os resultados como array associativo
+    // Exemplo: $registro['nome']
+    
+    PDO::ATTR_DEFAULT_FETCH_MODE
+
+    Configuração nativa:
+    PDO::FETCH_BOTH
+
+    Opções mais comuns:
+    PDO::FETCH_ASSOC -> Apenas índices associativos (arrays)
+    PDO::FETCH_NUM   -> Apenas índices numéricos
+    PDO::FETCH_BOTH  -> Associativos e numéricos (padrão)
+    PDO::FETCH_OBJ   -> Retorna objeto
+    */
+    PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
+
+
+    /*
+    // Mantém a conexão aberta para reutilização
+    // Útil em sistemas com muitas consultas
+    PDO::ATTR_PERSISTENT
+
+    Configuração nativa:
+    false
+
+    Opções:
+    false -> Abre e fecha a conexão normalmente (padrão)
+    true  -> Utiliza conexões persistentes
+    */
+    PDO::ATTR_PERSISTENT => false,
+
+    /*
+    PDO::ATTR_STRINGIFY_FETCHES
+
+    Configuração nativa:
+    false
+
+    Opções:
+    false -> Mantém tipos originais
+    true  -> Converte tudo para string
+    */
+    PDO::ATTR_STRINGIFY_FETCHES => false,
+];
+
+
+https://www.php.net/manual/en/pdo.constants.php
